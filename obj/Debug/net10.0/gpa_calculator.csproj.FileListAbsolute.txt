@@ -1,0 +1,15 @@
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/bin/Debug/net10.0/gpa_calculator
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/bin/Debug/net10.0/gpa_calculator.deps.json
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/bin/Debug/net10.0/gpa_calculator.runtimeconfig.json
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/bin/Debug/net10.0/gpa_calculator.dll
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/bin/Debug/net10.0/gpa_calculator.pdb
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.AssemblyInfoInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.AssemblyInfo.cs
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.csproj.CoreCompileInputs.cache
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.sourcelink.json
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.dll
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/refint/gpa_calculator.dll
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.pdb
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/gpa_calculator.genruntimeconfig.cache
+/Users/kevinreyes/Developer/code playground /C#/gpa_calculator/obj/Debug/net10.0/ref/gpa_calculator.dll
